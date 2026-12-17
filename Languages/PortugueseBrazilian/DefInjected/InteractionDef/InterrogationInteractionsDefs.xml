@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: interrogate -->
+  <PL_InterrogateInteraction.label>interrogar</PL_InterrogateInteraction.label>
+  <!-- EN: being interrogated -->
+  <PL_BeIntrrogatedInteraction.label>ser interrogado</PL_BeIntrrogatedInteraction.label>
+
+</LanguageData>

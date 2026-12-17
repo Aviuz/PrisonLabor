@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Prisoners -->
+  <PL_Prisoners_Menu.label>Prisioneiros</PL_Prisoners_Menu.label>
+  <!-- EN: Manage your faction prisoners -->
+  <PL_Prisoners_Menu.description>Gerencie os prisioneiros da sua facção</PL_Prisoners_Menu.description>
+
+</LanguageData>
