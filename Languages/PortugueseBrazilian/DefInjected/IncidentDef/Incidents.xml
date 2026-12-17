@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: revolt -->
+  <PrisonLabor_Revolt.label>revolta</PrisonLabor_Revolt.label>
+  <!-- EN: Revolt -->
+  <PrisonLabor_Revolt.letterLabel>Revolta</PrisonLabor_Revolt.letterLabel>
+  <!-- EN: Revolt has been started by {0}. The prisoners united under faction {1}, and began uprising with self-made weapons -->
+  <PrisonLabor_Revolt.letterText>{0} começou uma revolta. Os prisioneiros se uniram sob a facção {1} e se rebelaram com armas improvisadas</PrisonLabor_Revolt.letterText>
+  <!-- EN: resocialization offer -->
+  <PrisonLabor_ResocializationOffer.label>pedido de ressocialização</PrisonLabor_ResocializationOffer.label>
+  <!-- EN: Resocialization offer -->
+  <PrisonLabor_ResocializationOffer.letterLabel>Pedido de ressocialização</PrisonLabor_ResocializationOffer.letterLabel>
+  <!-- EN: Offer by {0}. -->
+  <PrisonLabor_ResocializationOffer.letterText>Pedido de {0}.</PrisonLabor_ResocializationOffer.letterText>
+  <!-- EN: prisoner suicide -->
+  <PrisonLabor_Suicide.label>suicídio de prisioneiro</PrisonLabor_Suicide.label>
+  <!-- EN: Prisoner suicide -->
+  <PrisonLabor_Suicide.letterLabel>Suicídio de prisioneiro</PrisonLabor_Suicide.letterLabel>
+  <!-- EN: {0} has commited suicide, because of bad treatment. -->
+  <PrisonLabor_Suicide.letterText>{0} cometeu suicídio por causa dos maus-tratos.</PrisonLabor_Suicide.letterText>
+
+</LanguageData>

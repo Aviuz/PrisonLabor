@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: This pawn has prisoners chains. Note: it is default Vanilla mechanics, but in hediff state -->
+  <PrisonLabor_PrisonerChains.description>Este personagem está acorrentado como prisioneiro. Obs.: é a mecânica normal do jogo, mas em forma de condição de saúde</PrisonLabor_PrisonerChains.description>
+  <!-- EN: prisoners chains -->
+  <PrisonLabor_PrisonerChains.label>correntes de prisioneiro</PrisonLabor_PrisonerChains.label>
+  <!-- EN: not active -->
+  <PrisonLabor_PrisonerChains.stages.0.label>inativo</PrisonLabor_PrisonerChains.stages.0.label>
+  <!-- EN: unchained totaly -->
+  <PrisonLabor_PrisonerChains.stages.1.label>totalmente solto</PrisonLabor_PrisonerChains.stages.1.label>
+  <!-- EN: unchained legs -->
+  <PrisonLabor_PrisonerChains.stages.2.label>pernas soltas</PrisonLabor_PrisonerChains.stages.2.label>
+  <!-- EN: unchained hands -->
+  <PrisonLabor_PrisonerChains.stages.3.label>mãos soltas</PrisonLabor_PrisonerChains.stages.3.label>
+  <!-- EN: active -->
+  <PrisonLabor_PrisonerChains.stages.4.label>ativo</PrisonLabor_PrisonerChains.stages.4.label>
+  <!-- EN: Prisoner has removed handscuffs -->
+  <PrisonLabor_RemovedHandscuffs.description>O prisioneiro está sem algemas</PrisonLabor_RemovedHandscuffs.description>
+  <!-- EN: Removed Handscuff -->
+  <PrisonLabor_RemovedHandscuffs.label>algemas removidas</PrisonLabor_RemovedHandscuffs.label>
+  <!-- EN: not active -->
+  <PrisonLabor_RemovedHandscuffs.stages.0.label>inativo</PrisonLabor_RemovedHandscuffs.stages.0.label>
+  <!-- EN: active -->
+  <PrisonLabor_RemovedHandscuffs.stages.1.label>ativo</PrisonLabor_RemovedHandscuffs.stages.1.label>
+  <!-- EN: Prisoner has removed legscuffs -->
+  <PrisonLabor_RemovedLegscuffs.description>O prisioneiro está sem grilhões</PrisonLabor_RemovedLegscuffs.description>
+  <!-- EN: Removed legscuffs -->
+  <PrisonLabor_RemovedLegscuffs.label>grilhões removidos</PrisonLabor_RemovedLegscuffs.label>
+  <!-- EN: not active -->
+  <PrisonLabor_RemovedLegscuffs.stages.0.label>inativo</PrisonLabor_RemovedLegscuffs.stages.0.label>
+  <!-- EN: active -->
+  <PrisonLabor_RemovedLegscuffs.stages.1.label>ativo</PrisonLabor_RemovedLegscuffs.stages.1.label>
+
+</LanguageData>

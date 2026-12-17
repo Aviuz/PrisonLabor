@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: watch prisoner -->
+  <PrisonLabor_SupervisePrisonLabor.label>vigiar prisioneiro</PrisonLabor_SupervisePrisonLabor.label>
+  <!-- EN: watch prisoner -->
+  <PrisonLabor_SupervisePrisonLabor.verb>vigiar prisioneiro</PrisonLabor_SupervisePrisonLabor.verb>
+  <!-- EN: watching prisoner -->
+  <PrisonLabor_SupervisePrisonLabor.gerund>vigiando prisioneiro</PrisonLabor_SupervisePrisonLabor.gerund>
+  <!-- EN: handling prisoner's chains -->
+  <PrisonLabor_HandleChains.label>cuidar das correntes do prisioneiro</PrisonLabor_HandleChains.label>
+  <!-- EN: handle prisoner's chains -->
+  <PrisonLabor_HandleChains.verb>cuidar das correntes do prisioneiro</PrisonLabor_HandleChains.verb>
+  <!-- EN: handling prisoner's chains -->
+  <PrisonLabor_HandleChains.gerund>cuidando das correntes do prisioneiro</PrisonLabor_HandleChains.gerund>
+  <!-- EN: taking to bed fellow prisoner -->
+  <PrisonLabor_TakeInmateToBed.label>levar colega de prisão para a cama</PrisonLabor_TakeInmateToBed.label>
+  <!-- EN: take to bed fellow prisoner -->
+  <PrisonLabor_TakeInmateToBed.verb>levar colega de prisão para a cama</PrisonLabor_TakeInmateToBed.verb>
+  <!-- EN: taking to bed fellow prisoner -->
+  <PrisonLabor_TakeInmateToBed.gerund>levando colega de prisão para a cama</PrisonLabor_TakeInmateToBed.gerund>
+
+</LanguageData>

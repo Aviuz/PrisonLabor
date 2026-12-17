@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Motivation -->
+  <PrisonLabor_Motivation.label>Motivação</PrisonLabor_Motivation.label>
+  <!-- EN: Motivation represents how motivated to work is prisoner. Motivation can be improved by colonists standing nearby. -->
+  <PrisonLabor_Motivation.description>A motivação mostra o quanto o prisioneiro está disposto a trabalhar. Ela aumenta quando há colonos por perto.</PrisonLabor_Motivation.description>
+  <!-- EN: Treatment happiness -->
+  <PrisonLabor_Treatment.label>Satisfação com o tratamento</PrisonLabor_Treatment.label>
+  <!-- EN: Treatment happiness represents how prisoners are content of treatment in colony. -->
+  <PrisonLabor_Treatment.description>A satisfação com o tratamento mostra o quanto os prisioneiros estão contentes com o tratamento na colônia.</PrisonLabor_Treatment.description>
+
+</LanguageData>
