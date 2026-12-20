@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Spectators are not needed -->
+  <PL_Interrogation.spectatorFilter.description>Não são necessários espectadores</PL_Interrogation.spectatorFilter.description>
+  <!-- EN: warden -->
+  <PL_Interrogation.roles.0.label>guarda</PL_Interrogation.roles.0.label>
+  <!-- EN: prisoner -->
+  <PL_Interrogation.roles.1.label>prisioneiro</PL_Interrogation.roles.1.label>
+
+</LanguageData>

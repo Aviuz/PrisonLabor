@@ -1,0 +1,189 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Force to work -->
+  <PrisonLabor_PrisonerWork>Forçar a trabalhar</PrisonLabor_PrisonerWork>
+  <!-- EN: Work and recruit -->
+  <PrisonLabor_WorkAndRecruit>Trabalhar e recrutar</PrisonLabor_WorkAndRecruit>
+  <!-- EN: Work and convert -->
+  <PrisonLabor_WorkAndConvert>Trabalhar e converter</PrisonLabor_WorkAndConvert>
+  <!-- EN: Work and enslave -->
+  <PrisonLabor_WorkAndEnslave>Trabalhar e escravizar</PrisonLabor_WorkAndEnslave>
+  <!-- EN: Your prisoner stopped working! -->
+  <PrisonLabor_LazyPrisonerMessage>Seu prisioneiro parou de trabalhar!</PrisonLabor_LazyPrisonerMessage>
+  <!-- EN: Warden response threshold -->
+  <PrisonLabor_WardenResponseThreshold>Limite para os guardas reagirem</PrisonLabor_WardenResponseThreshold>
+  <!-- EN: Stopping work threshold -->
+  <PrisonLabor_StoppingWorkThreshold>Limite para parar de trabalhar</PrisonLabor_StoppingWorkThreshold>
+  <!-- EN: Work type disabled for prisoners -->
+  <PrisonLabor_WorkTypeDisabled>Tipo de trabalho desativado para prisioneiros</PrisonLabor_WorkTypeDisabled>
+  <!-- EN: Show news -->
+  <PrisonLabor_ShowNews>Mostrar novidades</PrisonLabor_ShowNews>
+  <!-- EN: Showing news about changes in mod when prisoners detected. -->
+  <PrisonLabor_ShowNewsDesc>Mostra novidades sobre mudanças no mod quando houver prisioneiros.</PrisonLabor_ShowNewsDesc>
+  <!-- EN: Default prisoner interaction mode -->
+  <PrisonLabor_DefaultInterMode>Modo de interação padrão com prisioneiros</PrisonLabor_DefaultInterMode>
+  <!-- EN: Allowed work types: -->
+  <PrisonLabor_AllowedWorkTypes>Tipos de trabalho permitidos:</PrisonLabor_AllowedWorkTypes>
+  <!-- EN: allow all -->
+  <PrisonLabor_AllowAll>permitir todos</PrisonLabor_AllowAll>
+  <!-- EN: allow all work types -->
+  <PrisonLabor_AllowAllWorkTypes>permitir todos os tipos de trabalho</PrisonLabor_AllowAllWorkTypes>
+  <!-- EN: allowed work types: -->
+  <PrisonLabor_AllowedWorkTypesL>tipos de trabalho permitidos:</PrisonLabor_AllowedWorkTypesL>
+  <!-- EN: Browse -->
+  <PrisonLabor_Browse>Escolher</PrisonLabor_Browse>
+  <!-- EN: Motivation mechanics (!) -->
+  <PrisonLabor_MotivationMechanics>Mecânica de motivação (!)</PrisonLabor_MotivationMechanics>
+  <!-- EN: When checked prisoners need to be motivated.\n\nWARINING: Needs reloading save. -->
+  <PrisonLabor_MotivationWarning>Quando marcada, os prisioneiros precisam ser motivados.\n\nAVISO: é preciso recarregar o jogo salvo.</PrisonLabor_MotivationWarning>
+  <!-- EN: Inspiration/Motivation Icons -->
+  <PrisonLabor_MotivationIcons>Ícones de inspiração/motivação</PrisonLabor_MotivationIcons>
+  <!-- EN: When enabled icons will be displayed above prisoners heads. Blue icon for inspiration, and green icon for gaining motivation by other factors. -->
+  <PrisonLabor_MotivationIconsDesc>Quando ativado, mostra ícones acima da cabeça dos prisioneiros. Ícone azul para inspiração e ícone verde para motivação ganha por outros fatores.</PrisonLabor_MotivationIconsDesc>
+  <!-- EN: Prisoners can grow advanced plants -->
+  <PrisonLabor_CanGrowAdvanced>Prisioneiros podem cultivar plantas avançadas</PrisonLabor_CanGrowAdvanced>
+  <!-- EN: When disabled prisoners can only grow plants that not require any skills. -->
+  <PrisonLabor_CanGrowAdvancedDesc>Quando desativado, os prisioneiros só podem cultivar plantas que não exigem habilidade.</PrisonLabor_CanGrowAdvancedDesc>
+  <!-- EN: Version:  -->
+  <PrisonLabor_Version>Versão: </PrisonLabor_Version>
+  <!-- EN: Difficulty:  -->
+  <PrisonLabor_Difficulty>Dificuldade: </PrisonLabor_Difficulty>
+  <!-- EN: Defaults -->
+  <PrisonLabor_Defaults>Padrões</PrisonLabor_Defaults>
+  <!-- EN: Normal -->
+  <PrisonLabor_DifficultyNormal>Normal</PrisonLabor_DifficultyNormal>
+  <!-- EN: Casual -->
+  <PrisonLabor_DifficultyCasual>Casual</PrisonLabor_DifficultyCasual>
+  <!-- EN: Easy -->
+  <PrisonLabor_DifficultyEasy>Fácil</PrisonLabor_DifficultyEasy>
+  <!-- EN: Peaceful -->
+  <PrisonLabor_DifficultyPeaceful>Pacífico</PrisonLabor_DifficultyPeaceful>
+  <!-- EN: A joke -->
+  <PrisonLabor_DifficultyJoke>Uma piada</PrisonLabor_DifficultyJoke>
+  <!-- EN: Prisoners aren't working -->
+  <PrisonLabor_LazyPrisonerAlert>Prisioneiros não estão trabalhando</PrisonLabor_LazyPrisonerAlert>
+  <!-- EN: Prisoners are lazy. Try to motivate them. -->
+  <PrisonLabor_LazyPrisonerExplanationDef>Os prisioneiros estão com preguiça. Tente motivá-los.</PrisonLabor_LazyPrisonerExplanationDef>
+  <!-- EN: Those prisoners are lazy:\n\n{0}\nTry to motivate them. -->
+  <PrisonLabor_LazyPrisonerExplanation>Estes prisioneiros estão com preguiça:\n\n{0}\nTente motivá-los.</PrisonLabor_LazyPrisonerExplanation>
+  <!-- EN: Prisoners are starving -->
+  <PrisonLabor_StarvingPrisonerAlert>Prisioneiros passando fome</PrisonLabor_StarvingPrisonerAlert>
+  <!-- EN: Prisoners are starving and won't work. -->
+  <PrisonLabor_StarvingPrisonerExplanationDef>Os prisioneiros estão passando fome e não vão trabalhar.</PrisonLabor_StarvingPrisonerExplanationDef>
+  <!-- EN: Those prisoners are starving and won't work:\n\n{0} -->
+  <PrisonLabor_StarvingPrisonerExplanation>Estes prisioneiros estão passando fome e não vão trabalhar:\n\n{0}</PrisonLabor_StarvingPrisonerExplanation>
+  <!-- EN: Prison Labor Area -->
+  <PrisonLabor_LaborArea>Área de trabalho prisional</PrisonLabor_LaborArea>
+  <!-- EN: Labor area is area where only prisoners can work. No colonist's work allowed here except warden type jobs. -->
+  <PrisonLabor_LaborAreaDesc>A área de trabalho é uma área onde só prisioneiros podem trabalhar. Colonos não trabalham nela, exceto em tarefas de guarda.</PrisonLabor_LaborAreaDesc>
+  <!-- EN: Clear Labor Area -->
+  <PrisonLabor_ClearLaborArea>Limpar área de trabalho</PrisonLabor_ClearLaborArea>
+  <!-- EN: Expand Labor Area -->
+  <PrisonLabor_ExpandLaborArea>Expandir área de trabalho</PrisonLabor_ExpandLaborArea>
+  <!-- EN: Enable revolts -->
+  <PrisonLabor_EnableRevolts>Ativar revoltas</PrisonLabor_EnableRevolts>
+  <!-- EN: When enabled revolts will sometimes occur instead of vanilla incidents -->
+  <PrisonLabor_EnableRevoltsDesc>Quando ativado, às vezes acontecem revoltas no lugar dos eventos normais do jogo</PrisonLabor_EnableRevoltsDesc>
+  <!-- EN: Labor area isn't required to make prisoners work.\n\nThis area forbids colonists from working.\n\nIt's for situations where you don't want colonists to work in certain area. Prisoners will work anywhere they can enter. -->
+  <PrisonLabor_LaborAreaWarning>A área de trabalho não é necessária para os prisioneiros trabalharem.\n\nEsta área proíbe os colonos de trabalhar nela.\n\nServe para quando você não quer que os colonos trabalhem em certa área. Os prisioneiros trabalham em qualquer lugar onde possam entrar.</PrisonLabor_LaborAreaWarning>
+  <!-- EN: Don't show again -->
+  <PrisonLabor_DontShowAgain>Não mostrar de novo</PrisonLabor_DontShowAgain>
+  <!-- EN: Show treatment happiness -->
+  <PrisonLabor_ShowTreatmentHappiness>Mostrar satisfação com o tratamento</PrisonLabor_ShowTreatmentHappiness>
+  <!-- EN: When enabled treatment happiness will be shown in Needs tab. -->
+  <PrisonLabor_ShowTreatmentHappinessDesc>Quando ativado, a satisfação com o tratamento aparece na aba Situação.</PrisonLabor_ShowTreatmentHappinessDesc>
+  <!-- EN: Anyone -->
+  <PrisonLabor_ColonyOnlyShort>Qualquer um</PrisonLabor_ColonyOnlyShort>
+  <!-- EN: Colonists -->
+  <PrisonLabor_ColonistsOnlyShort>Colonos</PrisonLabor_ColonistsOnlyShort>
+  <!-- EN: Prisoners -->
+  <PrisonLabor_PrisonersOnlyShort>Prisioneiros</PrisonLabor_PrisonersOnlyShort>
+  <!-- EN: Anyone -->
+  <PrisonLabor_ColonyOnly>Qualquer um</PrisonLabor_ColonyOnly>
+  <!-- EN: Limit to colonists -->
+  <PrisonLabor_ColonistsOnly>Só colonos</PrisonLabor_ColonistsOnly>
+  <!-- EN: Any prisoner -->
+  <PrisonLabor_PrisonersOnly>Qualquer prisioneiro</PrisonLabor_PrisonersOnly>
+  <!-- EN: Any non colonist -->
+  <PrisonLabor_PrisonersAndSlaveOnly>Qualquer não colono</PrisonLabor_PrisonersAndSlaveOnly>
+  <!-- EN: Recruit -->
+  <PrisonLabor_RecruitButtonLabel>Recrutar</PrisonLabor_RecruitButtonLabel>
+  <!-- EN: Ready to join colony -->
+  <PrisonLabor_RecruitButtonDesc>Pronto para entrar na colônia</PrisonLabor_RecruitButtonDesc>
+  <!-- EN: Prisoners can escape -->
+  <PrisonLabor_Alert_EscapingPrisoners_Title>Prisioneiros podem fugir</PrisonLabor_Alert_EscapingPrisoners_Title>
+  <!-- EN: Prisoners can reach end of map and escape. They will run unless colonist will keep an eye on them. -->
+  <PrisonLabor_Alert_EscapingPrisoners_DefaultExplanation>Os prisioneiros podem chegar à borda do mapa e fugir. Eles vão fugir se nenhum colono ficar de olho neles.</PrisonLabor_Alert_EscapingPrisoners_DefaultExplanation>
+  <!-- EN: Those prisoners can escape:\n\n{0}\nThey will run unless colonist will keep an eye on them. -->
+  <PrisonLabor_Alert_EscapingPrisoners_ExplanationFormat>Estes prisioneiros podem fugir:\n\n{0}\nEles vão fugir se nenhum colono ficar de olho neles.</PrisonLabor_Alert_EscapingPrisoners_ExplanationFormat>
+  <!-- EN: Select Save -->
+  <PrisonLabor_ButtonRemoveModFromSave>Escolher jogo salvo</PrisonLabor_ButtonRemoveModFromSave>
+  <!-- EN: Remove Prison Labor mod from save -->
+  <PrisonLabor_ButtonRemoveModFromSaveDesc>Remover o mod Prison Labor de um jogo salvo</PrisonLabor_ButtonRemoveModFromSaveDesc>
+  <!-- EN: Backup -->
+  <PrisonLabor_ButtonBackup>Fazer backup</PrisonLabor_ButtonBackup>
+  <!-- EN: Proceed -->
+  <PrisonLabor_ButtonProceed>Continuar</PrisonLabor_ButtonProceed>
+  <!-- EN: Upgrading [PrisonLabor] mod -->
+  <PrisonLabor_UpgradeSaveProcessMessage>Atualizando o mod [PrisonLabor]</PrisonLabor_UpgradeSaveProcessMessage>
+  <!-- EN: You are going to remove Prison Labor mod from save. After this operation you will be able to play without the mod. -->
+  <PrisonLabor_UpgradeSaveDialogMessage>Você vai remover o mod Prison Labor do jogo salvo. Depois disso, poderá jogar sem o mod.</PrisonLabor_UpgradeSaveDialogMessage>
+  <!-- EN: Please backup your file with button below. -->
+  <PrisonLabor_BackupSaveDialogMessage>Faça um backup do seu arquivo com o botão abaixo.</PrisonLabor_BackupSaveDialogMessage>
+  <!-- EN: Tutorials -->
+  <PrisonLabor_ReplayTurorialsButton>Tutoriais</PrisonLabor_ReplayTurorialsButton>
+  <!-- EN: Show -->
+  <PrisonLabor_ShowTutorialButton>Mostrar</PrisonLabor_ShowTutorialButton>
+  <!-- EN: Assign Prisoner -->
+  <PrisonLabor_CommandBedSetOwnerLabel>Atribuir prisioneiro</PrisonLabor_CommandBedSetOwnerLabel>
+  <!-- EN: Assign this bed to be used by a specific prisoner -->
+  <PrisonLabor_CommandBedSetOwnerDesc>Atribui esta cama a um prisioneiro específico</PrisonLabor_CommandBedSetOwnerDesc>
+  <!-- EN: Enable prisoner suicide -->
+  <PrisonLabor_EnableSuicide>Ativar suicídio de prisioneiros</PrisonLabor_EnableSuicide>
+  <!-- EN: Enables suicide of prisoners when they aren't very happy -->
+  <PrisonLabor_EnableSuicideDesc>Permite que prisioneiros se suicidem quando estão muito infelizes</PrisonLabor_EnableSuicideDesc>
+  <!-- EN: Enable prisoner full heal rest -->
+  <PrisonLabor_EnableFullHealRest>Ativar repouso até a cura completa</PrisonLabor_EnableFullHealRest>
+  <!-- EN: Prisoner will stay in bed until fully healed -->
+  <PrisonLabor_EnableFullHealRestDesc>O prisioneiro fica na cama até se curar por completo</PrisonLabor_EnableFullHealRestDesc>
+  <!-- EN: Put handcuffs -->
+  <PrisonLabor_HandcuffsPut>Pôr algemas</PrisonLabor_HandcuffsPut>
+  <!-- EN: Remove handcuffs -->
+  <PrisonLabor_HandcuffsRemove>Tirar algemas</PrisonLabor_HandcuffsRemove>
+  <!-- EN: Put legcuffs -->
+  <PrisonLabor_LegcuffsPut>Pôr grilhões</PrisonLabor_LegcuffsPut>
+  <!-- EN: Remove legcuffs -->
+  <PrisonLabor_LegcuffsRemove>Tirar grilhões</PrisonLabor_LegcuffsRemove>
+  <!-- EN: Remove/put handcuffs -->
+  <PrisonLabor_ToggleHandscuffs>Tirar/pôr algemas</PrisonLabor_ToggleHandscuffs>
+  <!-- EN: Remove/put legscuffs -->
+  <PrisonLabor_ToggleLegscuffs>Tirar/pôr grilhões</PrisonLabor_ToggleLegscuffs>
+  <!-- EN: Enable Debug Logs -->
+  <PrisonLabor_EnableDebugLogs>Ativar registros de depuração</PrisonLabor_EnableDebugLogs>
+  <!-- EN: Turning on this option may spam log -->
+  <PrisonLabor_EnableDebugLogsDesc>Ligar esta opção pode encher o registro de mensagens</PrisonLabor_EnableDebugLogsDesc>
+  <!-- EN: Cannot take to bed -->
+  <PrisonLabor_CannotTakeToBed>Não é possível levar para a cama</PrisonLabor_CannotTakeToBed>
+  <!-- EN: Take {0} to bed -->
+  <PrisonLabor_TakingToBed>Levar {0} para a cama</PrisonLabor_TakingToBed>
+  <!-- EN: {0} must be a non player faction prisoner. -->
+  <PrisonLabor_MustBePrisoner>{0} precisa ser prisioneiro(a) de outra facção.</PrisonLabor_MustBePrisoner>
+  <!-- EN: {0} doesn't have any more intel. -->
+  <PrisonLabor_NoIntel>{0} não tem mais informações.</PrisonLabor_NoIntel>
+  <!-- EN: {0} needs some time before next interrogation. -->
+  <PrisonLabor_TooSoonInterrogation>{0} precisa de um tempo antes do próximo interrogatório.</PrisonLabor_TooSoonInterrogation>
+  <!-- EN: Something goes wrong, pawn is missing important component. -->
+  <PrisonLabor_MissingComp>Algo deu errado: falta um componente importante neste personagem.</PrisonLabor_MissingComp>
+  <!-- EN: Prisoner {0} -->
+  <PrisonLabor_Prisoner>Prisioneiro {0}</PrisonLabor_Prisoner>
+  <!-- EN: Mech can work in prison area -->
+  <PrisonLabor_MechWorksInLaborArea>Mecanoides podem trabalhar na área prisional</PrisonLabor_MechWorksInLaborArea>
+  <!-- EN: When disabled mechs will not work in prison labor area -->
+  <PrisonLabor_MechWorksInLaborAreaDesc>Quando desativado, os mecanoides não trabalham na área de trabalho prisional</PrisonLabor_MechWorksInLaborAreaDesc>
+  <!-- EN: Enable 'Force to Work' by default: -->
+  <PrisonLabor_EnableWorkByDefault>Ativar "Forçar a trabalhar" por padrão:</PrisonLabor_EnableWorkByDefault>
+  <!-- EN: When enabled all new prisoners will have enabled `Force to work` interaction mode -->
+  <PrisonLabor_EnableWorkByDefaultDesc>Quando ativado, todos os novos prisioneiros começam no modo de interação "Forçar a trabalhar"</PrisonLabor_EnableWorkByDefaultDesc>
+
+</LanguageData>

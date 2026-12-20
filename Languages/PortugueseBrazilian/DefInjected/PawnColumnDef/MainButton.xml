@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Interaction -->
+  <PL_InteractionColumn.label>Interação</PL_InteractionColumn.label>
+  <!-- EN: Interaction mode -->
+  <PL_InteractionColumn.headerTip>Modo de interação</PL_InteractionColumn.headerTip>
+  <!-- EN: Resocialization -->
+  <PL_Resocialization.label>Ressocialização</PL_Resocialization.label>
+  <!-- EN: Prisoner wants to join to your colony -->
+  <PL_Resocialization.headerTip>O prisioneiro quer entrar na sua colônia</PL_Resocialization.headerTip>
+  <!-- EN: Has Legcuffs -->
+  <PL_HasLegcuffs.label>Tem grilhões</PL_HasLegcuffs.label>
+  <!-- EN: Has Handcuffs -->
+  <PL_HasHandcuffs.label>Tem algemas</PL_HasHandcuffs.label>
+  <!-- EN: Ready to escape -->
+  <PL_EscapeColumn.label>Pronto para fugir</PL_EscapeColumn.label>
+  <!-- EN: Motivation -->
+  <PL_MotivationColumn.label>Motivação</PL_MotivationColumn.label>
+  <!-- EN: Treatment -->
+  <PL_TreatmentColumn.label>Tratamento</PL_TreatmentColumn.label>
+  <!-- EN: Has intel -->
+  <PL_HasIntel.label>Tem informações</PL_HasIntel.label>
+  <!-- EN: Is Working -->
+  <PL_IsWorking.label>Trabalhando</PL_IsWorking.label>
+
+</LanguageData>

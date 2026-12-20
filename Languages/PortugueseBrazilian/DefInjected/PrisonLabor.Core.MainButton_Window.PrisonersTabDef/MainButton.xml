@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: overview -->
+  <PL_Overview.label>visão geral</PL_Overview.label>
+  <!-- EN: work -->
+  <PL_LaborWindow.label>trabalho</PL_LaborWindow.label>
+  <!-- EN: Schedule -->
+  <PL_ScheduleWindow.label>Cronograma</PL_ScheduleWindow.label>
+  <!-- EN: Assign -->
+  <PL_AssignWindow.label>Atribuir</PL_AssignWindow.label>
+  <!-- EN: Dev -->
+  <PL_DevWindow.label>Dev</PL_DevWindow.label>
+
+</LanguageData>

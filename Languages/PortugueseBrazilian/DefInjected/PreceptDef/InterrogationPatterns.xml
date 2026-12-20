@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: prisoner interrogation -->
+  <PL_Interrogation.label>interrogatório de prisioneiro</PL_Interrogation.label>
+  <!-- EN: Initiate a prisoner interrogation. Warden will take prisoner and try to get usefull information. Depends on warden's traits and abilities prisoner may end up pretty beat up. -->
+  <PL_Interrogation.description>Inicia o interrogatório de um prisioneiro. Um guarda leva o prisioneiro e tenta obter informações úteis. Dependendo das características e habilidades do guarda, o prisioneiro pode acabar bem machucado.</PL_Interrogation.description>
+
+</LanguageData>

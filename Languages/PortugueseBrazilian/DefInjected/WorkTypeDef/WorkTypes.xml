@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Jailor -->
+  <PrisonLabor_Jailor.labelShort>Carcereiro</PrisonLabor_Jailor.labelShort>
+  <!-- EN: Jailor -->
+  <PrisonLabor_Jailor.pawnLabel>Carcereiro</PrisonLabor_Jailor.pawnLabel>
+  <!-- EN: watching prisoners -->
+  <PrisonLabor_Jailor.gerundLabel>vigiando prisioneiros</PrisonLabor_Jailor.gerundLabel>
+  <!-- EN: Manage prisoners, which includes escort, watching, releasing, and execution of prisoners. -->
+  <PrisonLabor_Jailor.description>Gerenciar prisioneiros, o que inclui escoltar, vigiar, libertar e executar prisioneiros.</PrisonLabor_Jailor.description>
+  <!-- EN: Supervise -->
+  <PrisonLabor_Jailor.verb>Supervisionar</PrisonLabor_Jailor.verb>
+
+</LanguageData>

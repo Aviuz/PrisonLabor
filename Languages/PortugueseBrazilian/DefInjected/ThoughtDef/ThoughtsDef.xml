@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: treated very good -->
+  <PrisonLabor_VeryGoodTreatment.stages.0.label>muito bem tratado</PrisonLabor_VeryGoodTreatment.stages.0.label>
+  <!-- EN: In this prison I've been treated very well. -->
+  <PrisonLabor_VeryGoodTreatment.stages.0.description>Nesta prisão me trataram muito bem.</PrisonLabor_VeryGoodTreatment.stages.0.description>
+  <!-- EN: not supervised -->
+  <PrisonLabor_LowMotivation.stages.0.label>sem supervisão</PrisonLabor_LowMotivation.stages.0.label>
+  <!-- EN: Nobody cares if I'm working or not. -->
+  <PrisonLabor_LowMotivation.stages.0.description>Ninguém liga se eu estou trabalhando ou não.</PrisonLabor_LowMotivation.stages.0.description>
+  <!-- EN: free time -->
+  <PrisonLabor_FreeTime.stages.0.label>tempo livre</PrisonLabor_FreeTime.stages.0.label>
+  <!-- EN: Even tough I'm prisoner, I can still have some free time. -->
+  <PrisonLabor_FreeTime.stages.0.description>Mesmo sendo prisioneiro, ainda tenho um pouco de tempo livre.</PrisonLabor_FreeTime.stages.0.description>
+
+</LanguageData>

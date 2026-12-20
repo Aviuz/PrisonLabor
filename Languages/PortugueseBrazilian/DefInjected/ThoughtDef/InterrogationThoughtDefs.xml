@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bit me -->
+  <PL_BitMe.stages.0.label>me mordeu</PL_BitMe.stages.0.label>
+  <!-- EN: this fricking lunatic bit me during interrogation -->
+  <PL_BitMe.stages.0.description>esse lunático maldito me mordeu durante o interrogatório</PL_BitMe.stages.0.description>
+  <!-- EN: kind interrogation -->
+  <PL_KindInterrogation.stages.0.label>interrogatório gentil</PL_KindInterrogation.stages.0.label>
+  <!-- EN: Interrogation was kind of... nice? -->
+  <PL_KindInterrogation.stages.0.description>O interrogatório foi meio... agradável?</PL_KindInterrogation.stages.0.description>
+  <!-- EN: interrogation -->
+  <PL_Interrogated.stages.0.label>interrogatório</PL_Interrogated.stages.0.label>
+  <!-- EN: brutal interrogation -->
+  <PL_BrutallyInterrogated.stages.0.label>interrogatório brutal</PL_BrutallyInterrogated.stages.0.label>
+  <!-- EN: they beat me up during interrogation -->
+  <PL_BrutallyInterrogated.stages.0.description>me bateram durante o interrogatório</PL_BrutallyInterrogated.stages.0.description>
+
+</LanguageData>
