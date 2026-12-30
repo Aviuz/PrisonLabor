@@ -13,7 +13,15 @@ namespace PrisonLabor.Core.AI.WorkGivers
 
     public override Job JobOnThing(Pawn pawn, Thing t, bool forced = false)
     {
-      return !pawn.IsPrisonerOfColony ? null : base.JobOnThing(pawn, t, forced);
+      if (!pawn.IsPrisonerOfColony)
+      {
+        return null;
+      }
+      if ( t is Pawn inmate && pawn.Equals(inmate))
+      {
+        return null;
+      }
+      return base.JobOnThing(pawn, t, forced);
     }
   }
 }
